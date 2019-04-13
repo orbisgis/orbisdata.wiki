@@ -10,7 +10,7 @@ Run the following groovy scripts in your favourite IDE or use the Groovy Console
 
 ```groovy
 // Connect to an H2GIS file database. if the database doesn't exist a new one is created.
-@GrabResolver(name='orbisgis', root='http://repo.orbisgis.org/')
+@GrabResolver(name='orbisgis', root='http://nexus-ng.orbisgis.org/')
 @Grab(group='org.orbisgis', module='data-manager', version='1.0-SNAPSHOT')
 
 import org.orbisgis.datamanager.h2gis.H2GIS
@@ -20,7 +20,7 @@ H2GIS.open([databaseName: './target/loadH2GIS'])
 
 ```groovy
 //How to query a spatial table
-@GrabResolver(name='orbisgis', root='http://repo.orbisgis.org/')
+@GrabResolver(name='orbisgis', root='http://nexus-ng.orbisgis.org/')
 @Grab(group='org.orbisgis', module='data-manager', version='1.0-SNAPSHOT')
 
 import org.orbisgis.datamanager.h2gis.H2GIS
@@ -39,7 +39,7 @@ println concat
 ```
 ```groovy
 //How to display the metadata of a spatial table
-@GrabResolver(name='orbisgis', root='http://repo.orbisgis.org/')
+@GrabResolver(name='orbisgis', root='http://nexus-ng.orbisgis.org/')
 @Grab(group='org.orbisgis', module='data-manager', version='1.0-SNAPSHOT')
 
 import org.orbisgis.datamanager.h2gis.H2GIS
@@ -60,7 +60,7 @@ println concat
 ```
 ```groovy
 //List column names from a shape file
-@GrabResolver(name='orbisgis', root='http://repo.orbisgis.org/')
+@GrabResolver(name='orbisgis', root='http://nexus-ng.orbisgis.org/')
 @Grab(group='org.orbisgis', module='data-manager', version='1.0-SNAPSHOT')
 
 
@@ -77,7 +77,7 @@ println((h2GIS.link('/tmp/myshapeFile.shp') as ITable).columnNames)
 // Let's imagine you have a sql file call myscript.sql that contains the following queries
 // CREATE TABLE buffer_distance as SELECT ST_BUFFER(THE_GEOM, ${distance}) as the_geom FROM rivers;
 // CREATE TABLE distance_risk as SELECT ST_ClosestPoint(a.the_geom, b.the_geom) as the_geom FROM buffer_distance as A, buildings as B WHERE ST_INTERSECTS(a.the_geom, b.the_geom);
-@GrabResolver(name='orbisgis', root='http://repo.orbisgis.org/')
+@GrabResolver(name='orbisgis', root='http://nexus-ng.orbisgis.org/')
 @Grab(group='org.orbisgis', module='data-manager', version='1.0-SNAPSHOT')
 
 
@@ -100,7 +100,7 @@ The use is identical to H2GIS but some features are not supported such as linked
 
 ```groovy
 // Connect to a PostGIS database
-@GrabResolver(name='orbisgis', root='http://repo.orbisgis.org/')
+@GrabResolver(name='orbisgis', root='http://nexus-ng.orbisgis.org/')
 @Grab(group='org.orbisgis', module='data-manager', version='1.0-SNAPSHOT')
 
 import org.orbisgis.datamanager.postgis.POSTGIS
