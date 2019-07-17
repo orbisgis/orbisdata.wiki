@@ -1,6 +1,4 @@
 # OrbisData
-OrbisData is library to provide a unique access point to query, manage, retrieve data.
-OrbisData is based on lambda expressions and sugar programming methods introduced since JAVA 8.
-OrbisData is closed to Groovy syntax and aims to provide an elegant and fluent framework to play with geospatial data.
+OrbisData is a library which provides a unique access point to query, manage, retrieve data. It is closed to Groovy syntax and aims to provide an elegant and fluent framework to play with geospatial data. Orbisdata is based on H2GIS, the spatial extension of the H2 database.
 
-**IMPORTANT :  OrbisData needs at least JAVA 8.**
+The project is divided in two parts : the data managing part which simplify the access and the manipulation of data and the processing part which allow to create and chain processes in order to create complex processing chains.
